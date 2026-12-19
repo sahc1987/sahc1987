@@ -12,7 +12,7 @@
 <p align="center">
   Full stack developer with <b>7+ years</b> in software, including team lead and QA lead roles.<br/>
   I build business software real operations run on: scheduling, billing, inventory, payments and role-based access.<br/>
-  Moving from <b>Miami</b> to <b>San Salvador</b> · open to <b>remote roles across LATAM</b> and <b>on-site/hybrid in El Salvador</b>.
+  Available in the <b>USA</b> and <b>El Salvador</b> · open to <b>remote roles across LATAM</b> and <b>on-site/hybrid</b>.
 </p>
 
 <br/>
@@ -27,6 +27,15 @@
 <p align="center">
   <a href="https://github.com/sahc1987/Ecommerce"><img src="assets/card-ecommerce.svg" width="100%" alt="Ecommerce: online store with web shop, back office and React Native app on one API. Row locks prevent overselling, idempotency keys prevent double orders, three test suites. React 18, React Native, Node/Express, PostgreSQL, Redis, Stripe, Docker."/></a>
   <sub><a href="https://github.com/sahc1987/Ecommerce">Repository</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sahc1987/spring-ai-agent"><img src="assets/card-agent.svg" width="100%" alt="Store Ops Agent: AI assistant for store staff that answers order, late-shipment and policy questions from the store's own data. The model only calls validated Java tools, refunds need a manager's approval, and a 37-case eval runs on the real model (latest 35/37). Java 25, Spring Boot 4, Spring AI, Claude Haiku, pgvector, React 19, Docker."/></a>
+  <sub><a href="https://github.com/sahc1987/spring-ai-agent">Repository</a></sub>
+</p>
+
+<p align="center">
+  <sub>More on GitHub: <a href="https://github.com/sahc1987/Portafolio">Portafolio</a> (bilingual portfolio, Next.js static export on AWS CloudFront, infra in CDK) · <a href="https://github.com/sahc1987/Quiz">QuizApp</a> (quiz platform with assignments and due dates, React + Express + PostgreSQL)</sub>
 </p>
 
 <br/>
@@ -83,6 +92,16 @@
   <img src="https://img.shields.io/badge/OpenShift-0B1220?style=flat-square&logo=redhatopenshift&logoColor=EE0000"/>
   <img src="https://img.shields.io/badge/REST_Assured-0B1220?style=flat-square&logo=java&logoColor=5A9E3F"/>
   <img src="https://img.shields.io/badge/SonarQube-0B1220?style=flat-square&logo=sonarqube&logoColor=4E9BCD"/>
+  <img src="https://img.shields.io/badge/Spring_AI-0B1220?style=flat-square&logo=spring&logoColor=6DB33F"/>
+  <img src="https://img.shields.io/badge/Claude_API-0B1220?style=flat-square&logo=anthropic&logoColor=D97757"/>
+  <img src="https://img.shields.io/badge/Ollama-0B1220?style=flat-square&logo=ollama&logoColor=white"/>
+  <img src="https://img.shields.io/badge/pgvector-0B1220?style=flat-square&logo=postgresql&logoColor=4169E1"/>
+  <img src="https://img.shields.io/badge/Flyway-0B1220?style=flat-square&logo=flyway&logoColor=CC0200"/>
+  <img src="https://img.shields.io/badge/JUnit_5-0B1220?style=flat-square&logo=junit5&logoColor=25A162"/>
+  <img src="https://img.shields.io/badge/Testcontainers-0B1220?style=flat-square&logo=docker&logoColor=2496ED"/>
+  <img src="https://img.shields.io/badge/Playwright-0B1220?style=flat-square"/>
+  <img src="https://img.shields.io/badge/AWS_CDK-0B1220?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Nginx-0B1220?style=flat-square&logo=nginx&logoColor=009639"/>
   <img src="https://img.shields.io/badge/Jira_·_TestRail_·_Zephyr-0B1220?style=flat-square&logo=jira&logoColor=0052CC"/>
 </p>
 
